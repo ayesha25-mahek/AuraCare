@@ -1,0 +1,6 @@
+{
+  "name": "AURA CARE",
+  "description": "AI-Assisted Well-being Monitoring & Support Platform providing multi-signal pattern analysis, explainable alerts, and human-in-the-loop review.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
